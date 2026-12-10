@@ -1,8 +1,8 @@
 # The Funniest One-Line Excuse for Being Late
 
 [![make.fun](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
-[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/Kopler12/kopler-late-excuse/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
-[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/Kopler12/kopler-late-excuse/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/Kopler12/kopler-late-excuse-2/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/Kopler12/kopler-late-excuse-2/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
 
 An entry for the make.fun competition "The Funniest One-Line Excuse for
 Being Late": one program that writes one line of text — the funniest
@@ -16,6 +16,8 @@ excuse for being late — to `/output/entry.txt`.
 with dry bureaucratic finality into a legal name change and a detour —
 which is, of course, why the speaker is late. No traffic, no dog, no
 eaten homework.
+
+Punchline-nya bekerja karena alasan telatnya bukan kejadian besar, melainkan harga diri yang harus diselamatkan lewat jalan memutar.
 
 ## How to run
 
